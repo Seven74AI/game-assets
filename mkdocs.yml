@@ -3,7 +3,7 @@ site_description: Reusable, commercial-safe free-asset stack and license rules f
 site_url: https://seven74ai.github.io/game-assets/
 repo_url: https://github.com/Seven74AI/game-assets
 theme:
-  name: material
+  variant: classic
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -21,7 +21,6 @@ theme:
         name: Switch to light mode
   features:
     - navigation.sections
-    - search.suggest
     - search.highlight
 markdown_extensions:
   - tables

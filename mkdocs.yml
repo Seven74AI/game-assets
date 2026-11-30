@@ -1,7 +1,6 @@
 site_name: Free Game Assets
 site_description: Reusable, commercial-safe free-asset stack and license rules for Godot games
 site_url: https://seven74ai.github.io/game-assets/
-docs_dir: .
 repo_url: https://github.com/Seven74AI/game-assets
 theme:
   name: material
@@ -29,7 +28,7 @@ markdown_extensions:
   - admonition
   - pymdownx.details
 nav:
-  - Home: README.md
+  - Home: index.md
   - 3D Models: 3d-models.md
   - Textures & Materials: textures-materials.md
   - Audio: audio.md

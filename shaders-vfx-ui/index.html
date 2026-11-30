@@ -1,0 +1,923 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Reusable, commercial-safe free-asset stack and license rules for Godot games">
+      
+      
+      
+        <link rel="canonical" href="https://seven74ai.github.io/game-assets/shaders-vfx-ui/">
+      
+      
+        <link rel="prev" href="../audio/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Shaders, VFX & UI - Free Game Assets</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#shaders" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Free Game Assets" class="md-header__button md-logo" aria-label="Free Game Assets" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Free Game Assets
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Shaders, VFX & UI
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Seven74AI/game-assets" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Free Game Assets" class="md-nav__button md-logo" aria-label="Free Game Assets" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Free Game Assets
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Seven74AI/game-assets" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../3d-models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3D Models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../textures-materials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Textures & Materials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../audio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shaders, VFX & UI
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shaders, VFX & UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#shaders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shaders
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#particle-and-flipbook-textures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Particle and flipbook textures
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fonts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ui" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#godot-asset-library-as-a-shelf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Godot Asset Library, as a shelf
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#best-first-stops" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Best first stops
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#shaders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shaders
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#particle-and-flipbook-textures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Particle and flipbook textures
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fonts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ui" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#godot-asset-library-as-a-shelf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Godot Asset Library, as a shelf
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#best-first-stops" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Best first stops
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+  <h1>Shaders, VFX & UI</h1>
+
+<p>Godot 4 can take these directly. Shaders have to be Godot's own <code>.gdshader</code> language (Godot 4.7 is the current stable docs). PNG and flipbook sheets are ordinary textures: put them on a <code>GPUParticles3D</code> quad with Billboard set to Particle Billboard. Unity and Unreal shader graphs do not drop in.</p>
+<p>For a phone build, develop on the Mobile renderer. The Compatibility renderer is the wider net for old phones and the web, and it has no particle trails. A full-screen post-process pass works on all three renderers and costs fill-rate. Anything that needs the normal buffer is Forward+ only.</p>
+<p>Commercial use below means the license text I opened allows a paid game. CC0 needs nothing. MIT means keep the notice. CC-BY means a credit line. SIL Open Font License means you may sell the game with the font inside it, and you ship the copyright line plus <code>OFL.txt</code> with the build. I did not download every zip.</p>
+<h2 id="shaders">Shaders</h2>
+<ul>
+<li><strong>Godot's built-in toon</strong></li>
+<li>URL: https://docs.godotengine.org/en/stable/classes/class_basematerial3d.html</li>
+<li>License: engine, MIT (https://godotengine.org/license)</li>
+<li>What it provides: <code>StandardMaterial3D</code> diffuse mode Toon and specular mode Toon. Roughness softens the lighting cut. No download.</li>
+<li>Style fit: the fastest flat low-poly shade. No ink outline.</li>
+<li>
+<p>Caveats: an outline is a second pass you add yourself. Toon here is a lighting cutoff, not halftone.</p>
+</li>
+<li>
+<p><strong>Godot Shaders</strong></p>
+</li>
+<li>URL: https://godotshaders.com/ — license https://godotshaders.com/license/ — FAQ https://godotshaders.com/faq/</li>
+<li>License: per post. Submitters pick CC0, MIT, or GPL v3. A "Shadertoy port" does not grant a new license; Shadertoy's default is CC BY-NC-SA 3.0.</li>
+<li>What it provides: copy-paste Godot shader code, including toon and cel shaders.</li>
+<li>Style fit: the right catalog for a toon or stylized look, after you filter.</li>
+<li>
+<p>Caveats: GPL v3 is a poor fit for a closed-source game. CC BY-NC-SA is non-commercial and share-alike. The license covers shader code only; screenshots, videos, and textures in those images are not included. The about page still says only CC0, MIT, and GPL v3, while the license page adds the Shadertoy case. Godot 3 posts use <code>.shader</code> and <code>hint_color</code>; Godot 4 wants <code>.gdshader</code> and <code>source_color</code> (https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.html).</p>
+</li>
+<li>
+<p><strong>Cartoon Toon Shader for Godot 4</strong></p>
+</li>
+<li>URL: https://lowendplay.itch.io/cartoon-toon-shader-for-godot-4</li>
+<li>License: CC0. No credit required.</li>
+<li>What it provides: a flat toon plus outline, a small low-poly water shader, and helper nodes. Tested by the author in Godot 4.7, Forward+. Zip is about 13 KB.</li>
+<li>Style fit: made for low-poly cartoon models. Flat and graphic. No halftone.</li>
+<li>
+<p>Caveats: Mobile and Compatibility were not tested by the author. Built for a single sun. Omni and spot lights look wrong. Transparent materials are unsupported.</p>
+</li>
+<li>
+<p><strong>REEBOO Stylized VFX Free Sample</strong></p>
+</li>
+<li>URL: https://godotengine.org/asset-library/asset/5561 — paid set https://reebo0.itch.io/stylized-vfx-godot</li>
+<li>License: MIT for the free sample.</li>
+<li>What it provides: three Godot 4 effects built from shaders and GPU particles: Hit Spark, Sword Slash, Pickup Sparkle. Under 100 particles each. Requires Godot 4.4 or newer, Forward+ or Mobile.</li>
+<li>Style fit: stylized combat juice for an action game. Preview it before you commit.</li>
+<li>
+<p>Caveats: three effects only. The 25-effect pack is paid. Compatibility renderer is not supported. Glow is recommended. Code was written with an AI assistant. Visuals are procedural.</p>
+</li>
+<li>
+<p><strong>VFX 2D Free</strong></p>
+</li>
+<li>URL: https://godotengine.org/asset-library/asset/5496 — itch https://heyheythere.itch.io/vfx-2d-free</li>
+<li>License: CC BY 4.0. Credit line is specified on the page. Commercial use is allowed.</li>
+<li>What it provides: explosion, smoke, spark, and a looping fire. Each is one shader on one 2D node. Godot 4.3 through 4.7, all three renderers, including mobile and web.</li>
+<li>Style fit: flat, with a pixel mode. Useful as HUD juice. These are 2D nodes, so they do not sit in the 3D world by themselves.</li>
+<li>Caveats: attribution required. The 16-effect version is a separate itch product. Page says code and text were made with AI assistance.</li>
+</ul>
+<h2 id="particle-and-flipbook-textures">Particle and flipbook textures</h2>
+<p>Godot 4 flipbook setup, stable 4.7 docs: https://docs.godotengine.org/en/stable/tutorials/3d/particles/process_material_properties.html. Billboard mode Particle Billboard, set H/V frames, then set Animation Speed above 0 on the process material. A speed of 1 plays the sheet once per particle lifetime.</p>
+<ul>
+<li><strong>Kenney Particle Pack</strong></li>
+<li>URL: https://kenney.nl/assets/particle-pack — Godot 4.1 package https://godotengine.org/asset-library/asset/784</li>
+<li>License: CC0 on the pack page. Site-wide confirmation: https://kenney.nl/support. No attribution required.</li>
+<li>What it provides: 80 sprites at 512×512 for particles, light cookies, and shaders. Direct zip, no account. The Asset Library package is the same art, prepacked for Godot.</li>
+<li>Style fit: circles, stars, and streaks tint cleanly into flat low-poly hits.</li>
+<li>
+<p>Caveats: shapes only. You build the particle systems.</p>
+</li>
+<li>
+<p><strong>Kenney Smoke Particles</strong></p>
+</li>
+<li>URL: https://kenney.nl/assets/smoke-particles</li>
+<li>License: CC0.</li>
+<li>What it provides: 70 smoke and explosion sprites. Released 2014.</li>
+<li>Style fit: cartoon smoke. Fine at low opacity and a flat tint.</li>
+<li>
+<p>Caveats: same as the particle pack. Older art, still listed as CC0.</p>
+</li>
+<li>
+<p><strong>Kenney Splat Pack</strong></p>
+</li>
+<li>URL: https://kenney.nl/assets/splat-pack</li>
+<li>License: CC0.</li>
+<li>What it provides: 30 splat textures. Released 2022.</li>
+<li>Style fit: hard-edged blots read as flat stamps on a low-poly hit.</li>
+<li>
+<p>Caveats: decal-like stamps, not animated flipbooks.</p>
+</li>
+<li>
+<p><strong>Kenney, everything else on those asset pages</strong></p>
+</li>
+<li>URL: https://kenney.nl/assets/series:VFX</li>
+<li>License: CC0 for every game asset on the asset pages, per the support page.</li>
+<li>What it provides: the VFX series index, including the packs above.</li>
+<li>Style fit: consistent flat vector look.</li>
+<li>
+<p>Caveats: the paid All-in-1 bundle is a convenience download of the same free files (https://kenney.itch.io/kenney-game-assets). You do not need it.</p>
+</li>
+<li>
+<p><strong>Raffaele Picca particle and VFX textures</strong></p>
+</li>
+<li>URL: https://github.com/RPicster/Godot-particle-and-vfx-textures</li>
+<li>License: CC0. README and <code>LICENSE</code> both say so. No attribution required.</li>
+<li>What it provides: glows, flares, and soft particle shapes at 1024, 256, and 64, black-and-white and alpha. Direct GitHub zip.</li>
+<li>Style fit: soft additive sparks and lens-style glows. Tint them and keep them small so they do not turn the game photoreal.</li>
+<li>
+<p>Caveats: there is a Godot demo in the repo. I could not confirm its Godot version: <code>project.godot</code> is not at the repository root. Use the PNGs in a Godot 4 <code>GPUParticles3D</code>. The repo dates from 2020.</p>
+</li>
+<li>
+<p><strong>Brackeys' VFX Bundle</strong></p>
+</li>
+<li>URL: https://brackeysgames.itch.io/brackeys-vfx-bundle</li>
+<li>License: the page says CC0, including commercial use, no attribution. It is a remix of Kenney, Picca, Thomas Iché, and CodeManu.</li>
+<li>What it provides: particle textures, flipbooks, and spritesheets used in a Godot VFX video. Direct itch download.</li>
+<li>Style fit: mixed. Kenney shapes fit. Iché's sheets are photographic smoke and fire.</li>
+<li>
+<p>Caveats: it is a repackage. CodeManu's own page disagrees with itself on the license (next entry). Prefer the original Kenney and Picca zips when the sheet came from them.</p>
+</li>
+<li>
+<p><strong>Unity Labs VFX flipbooks (Thomas Iché)</strong></p>
+</li>
+<li>URL: https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks</li>
+<li>License: the live page says CC0 and "use them in your projects."</li>
+<li>What it provides: smoke, cloud, flame, and explosion sequences as flipbook sheets plus EXR and TGA frame zips. Engine-agnostic textures.</li>
+<li>Style fit: photographic fire and smoke. A weak stylized fit unless you posterize and crush the palette.</li>
+<li>
+<p>Caveats: I confirmed the page text and the list of download links. I did not download each zip. Skip the Unity Image Sequencer. Prefer the smaller TGA sheets over HDR EXR on mobile. These are not a Unity-engine lock on the page I read.</p>
+</li>
+<li>
+<p><strong>Free Retro 3D Effects</strong></p>
+</li>
+<li>URL: https://cs5475.itch.io/free-retro-3d-effects</li>
+<li>License: CC0. No credit required.</li>
+<li>What it provides: six effects (explosion, smoke, flame, hit spark, magic burst, ground aura). Each is a 4×4 sheet, 128×128, with soft, 1-bit, and grey-for-tint copies, plus JSON. Godot 4 scenes use <code>AnimatedSprite3D</code>. Author says they load in Godot 4.6.</li>
+<li>Style fit: chunky low-poly and N64/PS1, not flat-vector. The 1-bit copies read as graphic stamps and stay cheap on a phone.</li>
+<li>
+<p>Caveats: six effects. Scenes are billboard sprites, not <code>GPUParticles3D</code>. Page says procedural drawing, no image-generation AI; code and page text had AI help. Published days before this research.</p>
+</li>
+<li>
+<p><strong>PVFX Foundry</strong></p>
+</li>
+<li>URL: https://nerijs.itch.io/pvfx-foundry</li>
+<li>License: CC0 for the sprite sheets and metadata. Credit is optional.</li>
+<li>What it provides: 253 pixel-art effects, grid sheets plus JSON (frame timing, pivots). A browser studio can recolor and export. Zip is about 28 MB. Nearest filtering.</li>
+<li>Style fit: pixel art, so it matches a low-poly game only if you already use chunky pixels. The "strict" binary-alpha versions are flatter and more graphic.</li>
+<li>
+<p>Caveats: not Godot scenes. You slice the sheets. Author disclosure: AI assisted the tool and some complex effects. Sheets are still marked CC0.</p>
+</li>
+<li>
+<p><strong>CodeManu Free VFX Asset Pack</strong></p>
+</li>
+<li>URL: https://codemanu.itch.io/vfx-free-pack</li>
+<li>License: conflict. The description says public domain, personal and commercial, no credit. The itch Asset license field says Creative Commons Attribution 4.0. A comment on the page points out that mismatch, and the author did not correct the description.</li>
+<li>What it provides: 22 pixel-art effects, spritesheets at 30 and 60 fps, plus frames and GIFs. About 90 MB.</li>
+<li>Style fit: pixel combat effects. Same pixel caveat as PVFX.</li>
+<li>Caveats: because the two license strings disagree, keep a CC BY credit if you ship them. I would not treat this as clean CC0.</li>
+</ul>
+<h2 id="fonts">Fonts</h2>
+<p>Godot 4 imports TTF, OTF, WOFF, and WOFF2 as dynamic fonts, and they stay sharp when resized: https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html. Download the files and ship them inside the game. Do not call Google's web API from a mobile build.</p>
+<ul>
+<li><strong>Google Fonts</strong></li>
+<li>URL: https://fonts.google.com/ — FAQ https://fonts.google.com/faq — files also at https://github.com/google/fonts</li>
+<li>License: per family. The FAQ says every family is free and may be sold inside a product. Most are SIL OFL 1.1. Some are Apache 2.0 or the Ubuntu Font License. The zip contains the license file. OFL rules for bundling: https://openfontlicense.org/how-to-use-ofl-fonts/</li>
+<li>What it provides: the practical font library. Direct family downloads.</li>
+<li>Style fit: pick a heavy display face for titles and a rounded sans for HUD.</li>
+<li>
+<p>Caveats: OFL lets you embed the font in a proprietary game. You still ship the copyright statement and the OFL text with the app. Do not sell the font by itself. If you modify a font, you cannot keep a Reserved Font Name. A credits screen is optional and does not replace <code>OFL.txt</code>. Check the family page, not the site banner.</p>
+</li>
+<li>
+<p><strong>Families whose OFL files I opened</strong>, all commercial-OK under that license:</p>
+</li>
+<li>Lilita One, chunky display. Reserved Font Name "Lilita". https://fonts.google.com/specimen/Lilita+One — https://github.com/google/fonts/blob/main/ofl/lilitaone/OFL.txt</li>
+<li>Baloo 2, soft rounded display and UI. No reserved name in the copyright header. https://github.com/google/fonts/blob/main/ofl/baloo2/OFL.txt</li>
+<li>Nunito, many weights, readable HUD. https://fonts.google.com/specimen/Nunito — https://github.com/google/fonts/blob/main/ofl/nunito/OFL.txt</li>
+<li>Patrick Hand, handwritten. https://github.com/google/fonts/blob/main/ofl/patrickhand/OFL.txt</li>
+<li>Style fit: Lilita One or Baloo 2 for titles, Nunito for buttons, Patrick Hand for handwritten notes.</li>
+<li>
+<p>Caveats: Lilita One's reserved name matters only if you edit and rename the font file.</p>
+</li>
+<li>
+<p><strong>Kenney Fonts</strong></p>
+</li>
+<li>URL: https://kenney.nl/assets/kenney-fonts — index https://kenney.nl/assets/tag:font</li>
+<li>License: covered by the site-wide CC0 statement on https://kenney.nl/support. The fonts page itself did not show a CC0 badge in the text I fetched, unlike the particle pages. Open the <code>License.txt</code> in the zip before you ship.</li>
+<li>What it provides: a small font pack. Kenney's All-in-1 file list counts it as 15 font files. I could not see the file names on the page.</li>
+<li>Style fit: Kenney's usual blocky game lettering, which matches their UI art.</li>
+<li>Caveats: file list unverified from the page alone. CC0 would mean no OFL notice, which is simpler than Google Fonts if the zip's license file agrees.</li>
+</ul>
+<h2 id="ui">UI</h2>
+<ul>
+<li><strong>Kenney UI Pack</strong></li>
+<li>URL: https://kenney.nl/assets/ui-pack</li>
+<li>License: CC0 via the support page. This pack page's fetched text did not repeat the license line.</li>
+<li>What it provides: the general button, panel, and slider set. Remade as 2.0.</li>
+<li>Style fit: clean vector UI. Easy to recolor.</li>
+<li>
+<p>Caveats: confirm the license file in the zip. Nine-slice the panels in a Godot <code>StyleBoxTexture</code>.</p>
+</li>
+<li>
+<p><strong>Kenney UI Pack – Adventure</strong></p>
+</li>
+<li>URL: https://kenney.nl/assets/ui-pack-adventure</li>
+<li>License: CC0, printed on the pack page. 130 files. Released 2024.</li>
+<li>What it provides: buttons, panels, and sliders in an adventure style.</li>
+<li>Style fit: closer to a stylized action game than the sci-fi UI pack.</li>
+<li>
+<p>Caveats: still flat vector UI, so pair it with a display font if you want a stronger look.</p>
+</li>
+<li>
+<p><strong>Kenney Input Prompts</strong></p>
+</li>
+<li>URL: https://kenney.nl/assets/input-prompts — guide https://kenney.nl/knowledge-base/game-assets-2d/using-input-prompts</li>
+<li>License: CC0 on the pack page and in the guide.</li>
+<li>What it provides: about 1,500 keyboard, mouse, touch, and controller glyphs, PNG and SVG, including touch gestures. Version 1.5a.</li>
+<li>Style fit: white glyphs that you tint. Touch icons matter on mobile. They are UI chrome.</li>
+<li>
+<p>Caveats: CC0 does not grant trademark rights in the console marks. Kenney's guide, dated 18 March 2026, says a platform can still reject the icons, and you should follow that platform's rules. Godot rasterizes SVG on import (https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html), so set a large import scale rather than expecting a live vector.</p>
+</li>
+<li>
+<p><strong>Game-icons.net</strong></p>
+</li>
+<li>URL: https://game-icons.net/ — terms https://game-icons.net/about.html</li>
+<li>License: CC BY 3.0. Commercial use is allowed. Credit the author, for example "Icons made by {author}. Available on https://game-icons.net".</li>
+<li>What it provides: thousands of black SVG and PNG game symbols. Direct download, including zip builds of the whole set.</li>
+<li>Style fit: single-color silhouettes that recolor into ink stamps. Better game-HUD fit than a general app icon set.</li>
+<li>
+<p>Caveats: attribution is required and is per author. The GitHub license file (https://github.com/game-icons/icons/blob/master/license.txt) marks a few contributors CC0 and the rest CC BY 3.0. I read that file through search, not as a raw download.</p>
+</li>
+<li>
+<p><strong>Font Awesome Free</strong></p>
+</li>
+<li>URL: https://fontawesome.com/license/free — download via https://github.com/FortAwesome/Font-Awesome</li>
+<li>License: icons as SVG and JS are CC BY 4.0. Icon font files are SIL OFL 1.1, with Reserved Font Name "Font Awesome". Other code is MIT. Their page says you may embed it in a commercial mobile app, and you should not strip the attribution comments already in the files.</li>
+<li>What it provides: a large general icon set, including a font Godot can import.</li>
+<li>Style fit: standard app icons. Fine for settings and pause if you recolor them.</li>
+<li>
+<p>Caveats: do not put "Font Awesome" in the game's name. Brand icons are trademarks and should only refer to that brand. Their page treats OFL as needing attribution; SIL's own FAQ treats a credit line as optional and the bundled license text as required. Follow Font Awesome's page for their files.</p>
+</li>
+<li>
+<p><strong>Material Symbols</strong></p>
+</li>
+<li>URL: https://fonts.google.com/icons — license statement https://github.com/google/material-design-icons — guide https://developers.google.com/fonts/docs/material_symbols</li>
+<li>License: Apache 2.0. The README says you may use them in products, and an about-screen credit is appreciated and not required. If you redistribute the font files, keep the Apache license text.</li>
+<li>What it provides: outlined, rounded, and sharp icons as SVG, PNG, and variable fonts. Material Icons, the older set, is no longer updated.</li>
+<li>Style fit: geometric product icons. Useful, not stylized. Rounded is the softer of the three.</li>
+<li>Caveats: I did not verify that Godot 4.7 exposes every variable-font axis. The safe path is individual SVGs imported at a large size. Do not load these from Google's servers in the shipped game.</li>
+</ul>
+<h2 id="godot-asset-library-as-a-shelf">Godot Asset Library, as a shelf</h2>
+<ul>
+<li>URL: https://godotengine.org/asset-library/asset</li>
+<li>License: per asset. The listing shows the license on the card. I saw MIT, Apache-2.0, GPL, and Proprietary side by side on 28 November 2026.</li>
+<li>What it provides: in-editor installs, including the Kenney particle package, REEBOO, and VFX 2D Free above.</li>
+<li>Style fit: depends on the asset. Read the card.</li>
+<li>Caveats: "free" on this shelf is not one license. Skip Proprietary and GPL unless you mean to comply with them. PopcornFX, on that same front page, is marked Proprietary. Install from the editor's AssetLib dock when you can. The website is the catalog.</li>
+</ul>
+<h2 id="best-first-stops">Best first stops</h2>
+<ol>
+<li>Set <code>StandardMaterial3D</code> to Toon, then download Kenney's Particle Pack, Splat Pack, and UI Pack – Adventure (CC0, direct zips) and build hits from flat stamps.</li>
+<li>Ship Lilita One or Baloo 2 plus Nunito from Google Fonts, and put each family's <code>OFL.txt</code> in the build.</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "search.suggest", "search.highlight"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

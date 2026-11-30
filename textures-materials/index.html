@@ -1,0 +1,606 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Reusable, commercial-safe free-asset stack and license rules for Godot games">
+      
+      
+      
+        <link rel="canonical" href="https://seven74ai.github.io/game-assets/textures-materials/">
+      
+      
+        <link rel="prev" href="../3d-models/">
+      
+      
+        <link rel="next" href="../audio/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Textures & Materials - Free Game Assets</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Free Game Assets" class="md-header__button md-logo" aria-label="Free Game Assets" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Free Game Assets
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Textures & Materials
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Seven74AI/game-assets" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Free Game Assets" class="md-nav__button md-logo" aria-label="Free Game Assets" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Free Game Assets
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Seven74AI/game-assets" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../3d-models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3D Models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Textures & Materials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../audio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../shaders-vfx-ui/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shaders, VFX & UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+  <h1>Textures & Materials</h1>
+
+<p>Photoreal PBR at full resolution is too heavy for a low-poly stylized game — download the small sizes (about 512–2K), use albedo plus a light normal or none, and keep roughness high. HDRIs are for lighting, not for a visible photographic sky. Godot's <code>ORMMaterial3D</code> reads ambient occlusion in red, roughness in green, and metallic in blue, and it expects OpenGL normals (green channel up). DirectX normals need that green channel flipped. Normal maps cost extra on mobile GPUs.</p>
+<p>Checked against each site's own pages on 29 November 2026. This is not legal advice.</p>
+<ul>
+<li><strong>Name:</strong> Poly Haven (formerly HDRI Haven, Texture Haven, and 3D Model Haven)</li>
+<li><strong>URL:</strong> https://polyhaven.com/ — license https://polyhaven.com/license</li>
+<li><strong>License:</strong> CC0. Commercial use, no attribution, and you may ship the files inside a product you sell. You cannot claim authorship or re-license them. Logos, example renders, and site copy are not CC0.</li>
+<li><strong>What it provides:</strong> Seamless photoscanned PBR materials and unclipped equirectangular HDRIs. No account. A representative texture (<code>square_tiles</code>) downloads at 1K, 2K, 4K, and 8K as JPG, PNG, or EXR, with albedo, roughness, AO, displacement, metalness when needed, both OpenGL and DirectX normals, and a packed ARM map. Publishing standard is at least 8192×8192, seamless on all axes (sometimes one axis only), and some maps are non-square. A representative HDRI (<code>kloofendal_48d_partly_cloudy_puresky</code>) downloads at 1K, 2K, 4K, 8K, and 16K as <code>.hdr</code> and <code>.exr</code>. The homepage advertises HDRIs at 16K and above. HDRIs do not tile; they light the scene.</li>
+<li><strong>Style fit:</strong> Excellent scan quality, wrong look if used raw. Take the 1K JPG, the <code>nor_gl</code> normal, and the ARM map, then grade the color toward a stylized look. A 1K–2K overcast or clear HDRI is enough to light a mobile level.</li>
+<li>
+<p><strong>Caveats:</strong> Masters are far too heavy for a phone. The site forbids scraping. Firefox with "delete cookies on close" breaks the in-browser zip. Patreon and the paid Blender add-on are optional.</p>
+</li>
+<li>
+<p><strong>Name:</strong> ambientCG (the library often still called CC0 Textures)</p>
+</li>
+<li><strong>URL:</strong> https://ambientcg.com/ — license https://docs.ambientcg.com/license/</li>
+<li><strong>License:</strong> CC0 1.0. Copy, modify, and use commercially with no attribution, including the raw files inside a game. Preview renders on the asset pages are covered too.</li>
+<li><strong>What it provides:</strong> The widest free PBR set: materials, atlases, decals, plain photos, Substance graphs, 3D models, terrain, and HDRIs. Direct zip links, no account. Materials commonly come as 1K, 2K, 4K, and 8K JPG or PNG. <code>PavingStones092</code> also has 12K. Recent HDRIs (<code>DaySkyHDRI072A</code>, <code>NightEnvironmentHDRI011</code>) come in 1K, 2K, 4K, 8K, 12K, and 16K. Docs describe HDRIs as unclipped equirectangular panoramas, so they are not surface tiles. Several material pages say the color map was reprocessed for better tiling. There is no single sentence that every material is seamless.</li>
+<li><strong>Style fit:</strong> Mostly photogrammetry or Substance. Use 1K or 2K JPG as flat color, and ignore displacement on mobile.</li>
+<li>
+<p><strong>Caveats:</strong> Resolution is per asset, not a guarantee of 8K. 8K PNG zips are often hundreds of megabytes. Patreon bulk sync is optional.</p>
+</li>
+<li>
+<p><strong>Name:</strong> TextureCan</p>
+</li>
+<li><strong>URL:</strong> https://www.texturecan.com/ — terms https://www.texturecan.com/terms/</li>
+<li><strong>License:</strong> The terms page says Creative Commons CC0 1.0 (they spell it "Universe"), free for any purpose including commercial, no attribution, and redistribution "together with your projects and 3D assets."</li>
+<li><strong>What it provides:</strong> Seamless, tileable PBR sets. The cling-film page lists downloads for 1K, 2K, and 4K maps plus an SBSAR. Typical maps are base color, normal, roughness, displacement, AO, metallic on metals, and sometimes opacity. No HDRI library showed up on the pages opened.</li>
+<li><strong>Style fit:</strong> The closest photoreal-adjacent stylized pattern set of the big libraries. Patterns can read as stylized if you keep the normal weak and the roughness high. Still CG-clean rather than hand-painted.</li>
+<li>
+<p><strong>Caveats:</strong> SBSAR needs Substance Player or compatible software; Godot cannot load SBSAR directly, so export maps. The terms page is the grant. Do not treat brands or logos inside a photo as cleared.</p>
+</li>
+<li>
+<p><strong>Name:</strong> 3DTextures.me</p>
+</li>
+<li><strong>URL:</strong> https://3dtextures.me/ — license https://3dtextures.me/about/</li>
+<li><strong>License:</strong> CC0. Commercial use, no attribution, redistribution allowed. Do not claim authorship.</li>
+<li><strong>What it provides:</strong> A large blog of seamless PBR sets aimed at Blender, Unreal, Unity, and Godot. The category list includes Stylized Textures (89) and Hand Painted (6), plus ordinary wood, metal, stone, and tile. Posts opened (e.g. <code>Stylized Card 001</code>) are free at 1024×1024 with color or diffuse, normal, displacement, roughness, and AO. Some also have metallic, emission, and opacity. 4K uncompressed PNG and SBS/SBSAR are Tier 3 Patreon. Downloads are one texture at a time. They tile.</li>
+<li><strong>Style fit:</strong> Best ready-made match for a stylized surface among the PBR sites. 1K is already a sensible mobile size. Hand-painted and card sets will sit on low-poly geometry better than a Poly Haven scan.</li>
+<li>
+<p><strong>Caveats:</strong> The same domain sells packs such as "100 Sci-fi PBR 4K." The FAQ says every texture on the site is CC0, but those product pages were not opened, so treat paid SKUs as unverified. Bulk "all textures" folder is a Ko-fi perk.</p>
+</li>
+<li>
+<p><strong>Name:</strong> cgbookcase</p>
+</li>
+<li><strong>URL:</strong> https://www.cgbookcase.com/textures</li>
+<li><strong>License:</strong> The textures page says CC0 1.0, free without credit. The homepage says "100% free, no restrictions." <code>https://www.cgbookcase.com/license</code> returned 404, so there is no separate license page.</li>
+<li><strong>What it provides:</strong> Photoscanned and authored PBR textures. Catalog labels include 4K, 6K, and 8K. Asset pages have a tiling preview. <code>White Hexagonal Tiles 01</code> includes base color, height, DirectX normal, roughness, and AO, plus experimental channel-packed maps. Map sets vary. A patron Google Drive holds the whole library. Individual pages are presented as free.</li>
+<li><strong>Style fit:</strong> Natural surfaces (bark, rock, moss, fabric, tiles). Useful as graded albedo. Too photographic and too sharp for stylized unless heavily simplified. No HDRIs found.</li>
+<li>
+<p><strong>Caveats:</strong> Normals are DirectX. In Godot, flip the green channel or the bumps invert. Whether every file is offered below 4K was not verified. The exact per-file download control did not appear in the fetched text.</p>
+</li>
+<li>
+<p><strong>Name:</strong> ShareTextures</p>
+</li>
+<li><strong>URL:</strong> https://www.sharetextures.com/ — license https://www.sharetextures.com/p/license</li>
+<li><strong>License:</strong> Their own "Custom CC0," not plain CC0. Personal and commercial use, modification allowed, no attribution. You may not redistribute the files on other sites, in plugins, or in collections without written permission, and you may not hotlink or auto-download them. The grant applies only to files downloaded from their site.</li>
+<li><strong>What it provides:</strong> The homepage says 1700+ textures, up to 4K, no registration. The license page does not list map types. Whether a given texture tiles was not verified on an asset page.</li>
+<li><strong>Style fit:</strong> Architectural wood, tile, and fabric are the usual contents. Treat them like any other photo PBR set: downsample and flatten for a stylized look. Unverified as a stylized source.</li>
+<li>
+<p><strong>Caveats:</strong> Shipping maps inside your own game is the intended use. Republishing them as a texture pack is not. "Custom CC0" is a real restriction, so do not file these next to Poly Haven in a license spreadsheet.</p>
+</li>
+<li>
+<p><strong>Name:</strong> Kenney</p>
+</li>
+<li><strong>URL:</strong> https://kenney.nl/assets/category:Textures — license FAQ https://kenney.nl/support</li>
+<li><strong>License:</strong> CC0. The support page says every game asset on the asset pages is public domain, including commercial projects, with no attribution. The site logo is not part of that grant.</li>
+<li><strong>What it provides:</strong> Small game textures, not scanned PBR. Verified packs: Prototype Textures (75 files, CC0) and Pattern Pack (80 seamless tiles at 256×256, CC0, plus vectors). Pattern Pack Pixel is 16×16. The texture category also lists pattern lines, road textures, retro textures, and skyboxes. Skybox resolution was not on the fetched page. The support page's CC0 statement covers asset-page packs. These tile (pattern packs say seamless). They are albedo and pattern art, not roughness or normal sets. Direct zip download.</li>
+<li><strong>Style fit:</strong> The best style match for blockout and stylized patterns: grids, flat colors, pixel and line patterns. They will not carry a hero surface on their own, and they are the right scale for mobile.</li>
+<li>
+<p><strong>Caveats:</strong> No PBR maps and no HDRIs in these packs. Skyboxes are illustrated skies, not lighting HDRIs. Confirm the license line on each pack page before you download. The skybox page fetch did not repeat the CC0 badge.</p>
+</li>
+<li>
+<p><strong>Name:</strong> 3DTexel, handmade library only</p>
+</li>
+<li><strong>URL:</strong> https://3dtexel.com/ — license https://3dtexel.com/asset-license/ (version 16 October 2026)</li>
+<li><strong>License:</strong> Two licenses. Free handmade assets are CC0: commercial use, no attribution, redistribution allowed. Everything else, including AI generations, community assets, premium assets, and subscription downloads, uses the 3DTexel License: commercial use inside a finished game is allowed, attribution is not required, and you may not resell or share the raw files, put them in another library, or train AI on them. Each product page has a badge. Read it.</li>
+<li><strong>What it provides:</strong> The homepage says 1,653 free handmade assets with a free account: 1,079 seamless 4K PBR textures, 49 real HDRIs, plus decals, models, foliage atlases, and IES lights. AI tools can make painterly materials, but those outputs are not CC0. Downloads need an account. Plugins exist for Unreal, Blender, and Substance, not Godot.</li>
+<li><strong>Style fit:</strong> Handmade 4K materials are still realistic. The stylized look lives mostly in the paid generator. Useful if you want extra CC0 surfaces after Poly Haven and ambientCG.</li>
+<li>
+<p><strong>Caveats:</strong> Account wall. Easy to download an AI asset and assume it is CC0. 4K is larger than a low-poly mobile game needs.</p>
+</li>
+<li>
+<p><strong>Name:</strong> OpenHDRI</p>
+</li>
+<li><strong>URL:</strong> https://openhdri.org/ — license https://openhdri.org/license</li>
+<li><strong>License:</strong> CC0. Any purpose, including commercial, no attribution required. Their license page also says you must not present the HDRIs as your own original capture.</li>
+<li><strong>What it provides:</strong> Environment maps only. The homepage lists 60 free HDRIs, no login and no ads: unclipped, 32-bit OpenEXR, up to 29K, each with a color checker. They are equirectangular lighting maps, not tiling textures. A desktop app that chooses 1K through 29K and downloads the whole set is limited to the Patreon "Light Booster" tier (€5/month). An individual free web download's resolution menu was not opened, so the 1K floor on the public site is unverified. The patron app page does state that range.</li>
+<li><strong>Style fit:</strong> Real captured light. A small overcast or clear exterior is the right kind of light for stylized geometry. A 29K file is useless on a phone. Do not use the photo as the visible sky if the world is supposed to look illustrated.</li>
+<li>
+<p><strong>Caveats:</strong> Young, small library. Confirm the file you actually click is the free CC0 original and not a patron-only extra.</p>
+</li>
+<li>
+<p><strong>Name:</strong> HDRMaps freebies</p>
+</li>
+<li><strong>URL:</strong> https://hdrmaps.com/freebies/ — terms https://hdrmaps.com/terms-of-use/</li>
+<li><strong>License:</strong> Not CC0. Product pages say "Royalty-Free." The terms grant use in games and commercial illustration, and let you edit the image. They keep copyright. You may not resell, redistribute, or bundle the file with a scene, model, or map meant for resale, and you may not relicense it as CC0 or GPL.</li>
+<li><strong>What it provides:</strong> A long list of €0 HDRIs, direct download, no account stated on the freebies index. <code>Cloudy sky and sun</code> is 8192×4096. <code>Fly Studio 2.0</code> is listed at 10000×5000 and marks full resolution as Patreon, so the free file is not always the master. These are lighting panoramas, not tiles.</li>
+<li><strong>Style fit:</strong> Same role as OpenHDRI: light the scene, then hide or replace the photographic sky. Prefer OpenHDRI when you want a clean CC0 file.</li>
+<li>
+<p><strong>Caveats:</strong> Read the terms before a commercial release. The paid store (homepage collection, 99€) is a different product. Resolution and "full resolution on Patreon" vary per freebie.</p>
+</li>
+<li>
+<p><strong>Name:</strong> FreePBR — skip for a commercial game unless you pay</p>
+</li>
+<li><strong>URL:</strong> https://freepbr.com/about-free-pbr/</li>
+<li><strong>License:</strong> Free only when you do not use them commercially. The about page asks $19 for a license that covers commercial use of the library. Redistribution of the source zips is not allowed.</li>
+<li><strong>What it provides:</strong> Game-oriented PBR sets at 2048×2048 PNG: albedo, normal, roughness, metallic, AO, sometimes height. The page says 600+ sets.</li>
+<li><strong>Style fit:</strong> Some sets are more game-like than a scan. The license blocks a commercial release.</li>
+<li><strong>Caveats:</strong> This is the common trap. The downloads look as free as Poly Haven. They are not, for a game you might sell.</li>
+</ul>
+<p><strong>Best first stops</strong></p>
+<ol>
+<li>Poly Haven for lighting and any surface you will simplify: CC0, no account, 1K downloads, OpenGL normals, and an ARM map that matches Godot.</li>
+<li>ambientCG when you need many tiling variants and want to pick 1K or 2K JPG directly.</li>
+<li>For a stylized surface, start with 3DTextures.me stylized sets at 1024, plus Kenney's pattern and prototype packs.</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "search.suggest", "search.highlight"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,6 +1,7 @@
 site_name: Free Game Assets
 site_description: Reusable, commercial-safe free-asset stack and license rules for Godot games
 site_url: https://seven74ai.github.io/game-assets/
+docs_dir: .
 repo_url: https://github.com/Seven74AI/game-assets
 theme:
   name: material

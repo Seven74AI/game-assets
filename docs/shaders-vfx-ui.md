@@ -1,10 +1,10 @@
-Godot 4 can take these directly. Shaders have to be Godot's own `.gdshader` language (Godot 4.7 is the current stable docs). PNG and flipbook sheets are ordinary textures: put them on a `GPUParticles3D` quad with Billboard set to Particle Billboard. Unity and Unreal shader graphs do not drop in.
+This page mixes two kinds of content. Shader **code** is engine-specific — each engine has its own shader language (Godot uses `.gdshader`, Unity and Unreal use their own graphs), and a shader written for one engine does not drop into another. Particle/flipbook **textures**, fonts, and UI icon sets are engine-agnostic and import everywhere. The shader entries below are Godot-specific; the texture, font, and UI entries are universal.
 
-For a phone build, develop on the Mobile renderer. The Compatibility renderer is the wider net for old phones and the web, and it has no particle trails. A full-screen post-process pass works on all three renderers and costs fill-rate. Anything that needs the normal buffer is Forward+ only.
+In Godot, for a phone build, develop on the Mobile renderer. The Compatibility renderer is the wider net for old phones and the web, and it has no particle trails. A full-screen post-process pass works on all three renderers and costs fill-rate. Anything that needs the normal buffer is Forward+ only.
 
 Commercial use below means the license text I opened allows a paid game. CC0 needs nothing. MIT means keep the notice. CC-BY means a credit line. SIL Open Font License means you may sell the game with the font inside it, and you ship the copyright line plus `OFL.txt` with the build. I did not download every zip.
 
-## Shaders
+## Shaders (Godot)
 
 - **Godot's built-in toon**
   - URL: https://docs.godotengine.org/en/stable/classes/class_basematerial3d.html
@@ -43,7 +43,7 @@ Commercial use below means the license text I opened allows a paid game. CC0 nee
 
 ## Particle and flipbook textures
 
-Godot 4 flipbook setup, stable 4.7 docs: https://docs.godotengine.org/en/stable/tutorials/3d/particles/process_material_properties.html. Billboard mode Particle Billboard, set H/V frames, then set Animation Speed above 0 on the process material. A speed of 1 plays the sheet once per particle lifetime.
+In Godot, flipbook setup (stable 4.7 docs): https://docs.godotengine.org/en/stable/tutorials/3d/particles/process_material_properties.html. Billboard mode Particle Billboard, set H/V frames, then set Animation Speed above 0 on the process material. A speed of 1 plays the sheet once per particle lifetime.
 
 - **Kenney Particle Pack**
   - URL: https://kenney.nl/assets/particle-pack — Godot 4.1 package https://godotengine.org/asset-library/asset/784
@@ -78,7 +78,7 @@ Godot 4 flipbook setup, stable 4.7 docs: https://docs.godotengine.org/en/stable/
   - License: CC0. README and `LICENSE` both say so. No attribution required.
   - What it provides: glows, flares, and soft particle shapes at 1024, 256, and 64, black-and-white and alpha. Direct GitHub zip.
   - Style fit: soft additive sparks and lens-style glows. Tint them and keep them small so they do not turn the game photoreal.
-  - Caveats: there is a Godot demo in the repo. I could not confirm its Godot version: `project.godot` is not at the repository root. Use the PNGs in a Godot 4 `GPUParticles3D`. The repo dates from 2020.
+  - Caveats: there is a Godot demo in the repo. I could not confirm its Godot version: `project.godot` is not at the repository root. Use the PNGs in any engine's particle system. The repo dates from 2020.
 
 - **Brackeys' VFX Bundle**
   - URL: https://brackeysgames.itch.io/brackeys-vfx-bundle
@@ -97,9 +97,9 @@ Godot 4 flipbook setup, stable 4.7 docs: https://docs.godotengine.org/en/stable/
 - **Free Retro 3D Effects**
   - URL: https://cs5475.itch.io/free-retro-3d-effects
   - License: CC0. No credit required.
-  - What it provides: six effects (explosion, smoke, flame, hit spark, magic burst, ground aura). Each is a 4×4 sheet, 128×128, with soft, 1-bit, and grey-for-tint copies, plus JSON. Godot 4 scenes use `AnimatedSprite3D`. Author says they load in Godot 4.6.
+  - What it provides: six effects (explosion, smoke, flame, hit spark, magic burst, ground aura). Each is a 4×4 sheet, 128×128, with soft, 1-bit, and grey-for-tint copies, plus JSON. Godot 4 scenes (engine-specific) use `AnimatedSprite3D`. Author says they load in Godot 4.6.
   - Style fit: chunky low-poly and N64/PS1, not flat-vector. The 1-bit copies read as graphic stamps and stay cheap on a phone.
-  - Caveats: six effects. Scenes are billboard sprites, not `GPUParticles3D`. Page says procedural drawing, no image-generation AI; code and page text had AI help. Published days before this research.
+  - Caveats: six effects. Scenes are billboard sprites, not a GPU particle system. Page says procedural drawing, no image-generation AI; code and page text had AI help. Published days before this research.
 
 - **PVFX Foundry**
   - URL: https://nerijs.itch.io/pvfx-foundry
@@ -117,7 +117,7 @@ Godot 4 flipbook setup, stable 4.7 docs: https://docs.godotengine.org/en/stable/
 
 ## Fonts
 
-Godot 4 imports TTF, OTF, WOFF, and WOFF2 as dynamic fonts, and they stay sharp when resized: https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html. Download the files and ship them inside the game. Do not call Google's web API from a mobile build.
+Fonts are engine-agnostic files: download TTF/OTF and ship them inside the game, and they stay sharp when resized. In Godot, TTF, OTF, WOFF, and WOFF2 import as dynamic fonts: https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html. Do not call Google's web API from a mobile build.
 
 - **Google Fonts**
   - URL: https://fonts.google.com/ — FAQ https://fonts.google.com/faq — files also at https://github.com/google/fonts
@@ -148,7 +148,7 @@ Godot 4 imports TTF, OTF, WOFF, and WOFF2 as dynamic fonts, and they stay sharp 
   - License: CC0 via the support page. This pack page's fetched text did not repeat the license line.
   - What it provides: the general button, panel, and slider set. Remade as 2.0.
   - Style fit: clean vector UI. Easy to recolor.
-  - Caveats: confirm the license file in the zip. Nine-slice the panels in a Godot `StyleBoxTexture`.
+  - Caveats: confirm the license file in the zip. Nine-slice the panels (in Godot, a `StyleBoxTexture`).
 
 - **Kenney UI Pack – Adventure**
   - URL: https://kenney.nl/assets/ui-pack-adventure
@@ -162,7 +162,7 @@ Godot 4 imports TTF, OTF, WOFF, and WOFF2 as dynamic fonts, and they stay sharp 
   - License: CC0 on the pack page and in the guide.
   - What it provides: about 1,500 keyboard, mouse, touch, and controller glyphs, PNG and SVG, including touch gestures. Version 1.5a.
   - Style fit: white glyphs that you tint. Touch icons matter on mobile. They are UI chrome.
-  - Caveats: CC0 does not grant trademark rights in the console marks. Kenney's guide, dated 18 March 2026, says a platform can still reject the icons, and you should follow that platform's rules. Godot rasterizes SVG on import (https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html), so set a large import scale rather than expecting a live vector.
+  - Caveats: CC0 does not grant trademark rights in the console marks. Kenney's guide, dated 18 March 2026, says a platform can still reject the icons, and you should follow that platform's rules. Some engines rasterize SVG on import (in Godot: https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html), so set a large import scale rather than expecting a live vector.
 
 - **Game-icons.net**
   - URL: https://game-icons.net/ — terms https://game-icons.net/about.html
@@ -174,7 +174,7 @@ Godot 4 imports TTF, OTF, WOFF, and WOFF2 as dynamic fonts, and they stay sharp 
 - **Font Awesome Free**
   - URL: https://fontawesome.com/license/free — download via https://github.com/FortAwesome/Font-Awesome
   - License: icons as SVG and JS are CC BY 4.0. Icon font files are SIL OFL 1.1, with Reserved Font Name "Font Awesome". Other code is MIT. Their page says you may embed it in a commercial mobile app, and you should not strip the attribution comments already in the files.
-  - What it provides: a large general icon set, including a font Godot can import.
+  - What it provides: a large general icon set, including an icon font any engine can import.
   - Style fit: standard app icons. Fine for settings and pause if you recolor them.
   - Caveats: do not put "Font Awesome" in the game's name. Brand icons are trademarks and should only refer to that brand. Their page treats OFL as needing attribution; SIL's own FAQ treats a credit line as optional and the bundled license text as required. Follow Font Awesome's page for their files.
 
@@ -183,9 +183,9 @@ Godot 4 imports TTF, OTF, WOFF, and WOFF2 as dynamic fonts, and they stay sharp 
   - License: Apache 2.0. The README says you may use them in products, and an about-screen credit is appreciated and not required. If you redistribute the font files, keep the Apache license text.
   - What it provides: outlined, rounded, and sharp icons as SVG, PNG, and variable fonts. Material Icons, the older set, is no longer updated.
   - Style fit: geometric product icons. Useful, not stylized. Rounded is the softer of the three.
-  - Caveats: I did not verify that Godot 4.7 exposes every variable-font axis. The safe path is individual SVGs imported at a large size. Do not load these from Google's servers in the shipped game.
+  - Caveats: I did not verify that every engine exposes every variable-font axis. The safe path is individual SVGs imported at a large size. Do not load these from Google's servers in the shipped game.
 
-## Godot Asset Library, as a shelf
+## Godot Asset Library (Godot-only), as a shelf
 
 - URL: https://godotengine.org/asset-library/asset
 - License: per asset. The listing shows the license on the card. I saw MIT, Apache-2.0, GPL, and Proprietary side by side on 28 November 2026.
@@ -195,5 +195,5 @@ Godot 4 imports TTF, OTF, WOFF, and WOFF2 as dynamic fonts, and they stay sharp 
 
 ## Best first stops
 
-1. Set `StandardMaterial3D` to Toon, then download Kenney's Particle Pack, Splat Pack, and UI Pack – Adventure (CC0, direct zips) and build hits from flat stamps.
+1. In Godot, set `StandardMaterial3D` to Toon (other engines: use a toon/cel shader), then download Kenney's Particle Pack, Splat Pack, and UI Pack – Adventure (CC0, direct zips) and build hits from flat stamps.
 2. Ship Lilita One or Baloo 2 plus Nunito from Google Fonts, and put each family's `OFL.txt` in the build.

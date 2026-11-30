@@ -1,6 +1,6 @@
 # Free Game Assets
 
-A reusable, commercial-safe free-asset stack for Godot games. Researched for a 3D action game but applies to any project — 3D action, top-down shooter, card game, incremental, or future titles. A short CC0-first list that reads as one coherent art direction, not a grab-bag.
+An engine-agnostic free-asset catalog for games on any platform — browser, mobile, desktop, and console. Curated sources for audio, music, textures, 2D sprites, and 3D models, license rules, and asset-creation skills. Works with Godot, Unreal, Unity, Phaser, or any framework. Researched for a 3D action game but applies to any project — 3D action, top-down shooter, card game, incremental, or future titles. A short CC0-first list that reads as one coherent art direction, not a grab-bag.
 
 Source pages were checked 29 November 2026. This is not legal advice: the license on the file you download decides it, because several catalogs are per-asset and several "free" grants still bar redistribution or paid use.
 
@@ -21,12 +21,17 @@ Source pages were checked 29 November 2026. This is not legal advice: the licens
 
 ## Source reports
 
+- [2D Sprites](2d-sprites.md) — free 2D sprites and sprite sheets
 - [3D models](3d-models.md) — free commercial 3D models and rigs
 - [Textures & materials](textures-materials.md) — PBR/HDRIs and stylized textures
 - [Audio](audio.md) — SFX and music by license
 - [Shaders, VFX & UI](shaders-vfx-ui.md) — toon shaders, particles, fonts, UI
 
 Each report is the full source list with URLs and per-site license notes. Read the one that matches the asset you need.
+
+## Create assets
+
+Asset-creation skills for building your own art, audio, and 2D/3D content are documented in [Create assets](create-assets.md) (coming; currently being built on the top-down-shooter repo).
 
 ## License rules (the part that matters)
 

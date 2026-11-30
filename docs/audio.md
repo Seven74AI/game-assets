@@ -1,4 +1,4 @@
-Free audio that can ship in a commercial Godot 4 mobile game is a license filter first and a style filter second. CC0 and "no attribution, commercial OK" packs are the safe default. CC-BY is fine if a credits screen names the track and author. Skip CC-BY-NC, Sampling+, and anything whose license never mentions games. Godot 4 imports WAV, OGG, and MP3; OGG is the practical mobile size.
+Free audio that can ship in a commercial game is a license filter first and a style filter second. CC0 and "no attribution, commercial OK" packs are the safe default. CC-BY is fine if a credits screen names the track and author. Skip CC-BY-NC, Sampling+, and anything whose license never mentions games. WAV, OGG, and MP3 are the portable formats; OGG is the practical web/mobile size.
 
 ## Freesound
 

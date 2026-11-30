@@ -1,4 +1,4 @@
-Photoreal PBR at full resolution is too heavy for a low-poly stylized game — download the small sizes (about 512–2K), use albedo plus a light normal or none, and keep roughness high. HDRIs are for lighting, not for a visible photographic sky. Godot's `ORMMaterial3D` reads ambient occlusion in red, roughness in green, and metallic in blue, and it expects OpenGL normals (green channel up). DirectX normals need that green channel flipped. Normal maps cost extra on mobile GPUs.
+Photoreal PBR at full resolution is too heavy for a low-poly stylized game — download the small sizes (about 512–2K), use albedo plus a light normal or none, and keep roughness high. HDRIs are for lighting, not for a visible photographic sky. Packed ORM maps read ambient occlusion in red, roughness in green, and metallic in blue. OpenGL-based engines expect green-channel-up normals; DirectX normals need that green channel flipped — check your engine. Normal maps cost extra on mobile GPUs.
 
 Checked against each site's own pages on 29 November 2026. This is not legal advice.
 
@@ -21,7 +21,7 @@ Checked against each site's own pages on 29 November 2026. This is not legal adv
 - **License:** The terms page says Creative Commons CC0 1.0 (they spell it "Universe"), free for any purpose including commercial, no attribution, and redistribution "together with your projects and 3D assets."
 - **What it provides:** Seamless, tileable PBR sets. The cling-film page lists downloads for 1K, 2K, and 4K maps plus an SBSAR. Typical maps are base color, normal, roughness, displacement, AO, metallic on metals, and sometimes opacity. No HDRI library showed up on the pages opened.
 - **Style fit:** The closest photoreal-adjacent stylized pattern set of the big libraries. Patterns can read as stylized if you keep the normal weak and the roughness high. Still CG-clean rather than hand-painted.
-- **Caveats:** SBSAR needs Substance Player or compatible software; Godot cannot load SBSAR directly, so export maps. The terms page is the grant. Do not treat brands or logos inside a photo as cleared.
+- **Caveats:** SBSAR needs Substance Player or compatible software; most engines cannot load SBSAR directly, so export maps. The terms page is the grant. Do not treat brands or logos inside a photo as cleared.
 
 - **Name:** 3DTextures.me
 - **URL:** https://3dtextures.me/ — license https://3dtextures.me/about/
@@ -35,7 +35,7 @@ Checked against each site's own pages on 29 November 2026. This is not legal adv
 - **License:** The textures page says CC0 1.0, free without credit. The homepage says "100% free, no restrictions." `https://www.cgbookcase.com/license` returned 404, so there is no separate license page.
 - **What it provides:** Photoscanned and authored PBR textures. Catalog labels include 4K, 6K, and 8K. Asset pages have a tiling preview. `White Hexagonal Tiles 01` includes base color, height, DirectX normal, roughness, and AO, plus experimental channel-packed maps. Map sets vary. A patron Google Drive holds the whole library. Individual pages are presented as free.
 - **Style fit:** Natural surfaces (bark, rock, moss, fabric, tiles). Useful as graded albedo. Too photographic and too sharp for stylized unless heavily simplified. No HDRIs found.
-- **Caveats:** Normals are DirectX. In Godot, flip the green channel or the bumps invert. Whether every file is offered below 4K was not verified. The exact per-file download control did not appear in the fetched text.
+- **Caveats:** Normals are DirectX. For OpenGL-based engines, flip the green channel or the bumps invert. Whether every file is offered below 4K was not verified. The exact per-file download control did not appear in the fetched text.
 
 - **Name:** ShareTextures
 - **URL:** https://www.sharetextures.com/ — license https://www.sharetextures.com/p/license
@@ -81,6 +81,6 @@ Checked against each site's own pages on 29 November 2026. This is not legal adv
 
 **Best first stops**
 
-1. Poly Haven for lighting and any surface you will simplify: CC0, no account, 1K downloads, OpenGL normals, and an ARM map that matches Godot.
+1. Poly Haven for lighting and any surface you will simplify: CC0, no account, 1K downloads, OpenGL normals, and a packed ARM map.
 2. ambientCG when you need many tiling variants and want to pick 1K or 2K JPG directly.
 3. For a stylized surface, start with 3DTextures.me stylized sets at 1024, plus Kenney's pattern and prototype packs.

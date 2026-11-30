@@ -1,5 +1,5 @@
 site_name: Free Game Assets
-site_description: Reusable, commercial-safe free-asset stack and license rules for Godot games
+site_description: Engine-agnostic free-asset catalog for games on any platform (browser, mobile, desktop, console). Curated sources for audio, music, textures, 2D sprites, and 3D models, license rules, and asset-creation skills.
 site_url: https://seven74ai.github.io/game-assets/
 repo_url: https://github.com/Seven74AI/game-assets
 theme:
@@ -28,7 +28,10 @@ markdown_extensions:
   - pymdownx.details
 nav:
   - Home: index.md
-  - 3D Models: 3d-models.md
-  - Textures & Materials: textures-materials.md
-  - Audio: audio.md
-  - Shaders, VFX & UI: shaders-vfx-ui.md
+  - Find assets:
+      - 2D Sprites: 2d-sprites.md
+      - 3D Models: 3d-models.md
+      - Textures & Materials: textures-materials.md
+      - Audio: audio.md
+      - Shaders, VFX & UI: shaders-vfx-ui.md
+  - Create assets: create-assets.md
